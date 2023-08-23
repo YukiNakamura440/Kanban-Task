@@ -31,7 +31,6 @@ import { Textarea } from "./ui/textarea";
 import * as z from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
-import { ScrollArea } from "./ui/scroll-area";
 
 const formSchema = z.object({
   taskName: z
